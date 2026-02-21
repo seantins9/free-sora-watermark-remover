@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.sorawatermark-remover.com/logo.png" alt="Sora Watermark Remover Logo" width="120" />
+  <img src="screenshots/logo.jpg" alt="Sora Watermark Remover Logo" width="120" />
 </p>
 
 <h1 align="center">Sora Watermark Remover</h1>
