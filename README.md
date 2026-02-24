@@ -117,7 +117,7 @@ We take privacy seriously:
 ## FAQ
 
 **Is it really free?**
-Yes. Every new account gets 3 free watermark removals. No credit card required.
+Yes. Every new account gets 1 free watermark removal. No credit card required.
 
 **How fast is it?**
 Average processing time is 0.91 seconds. Most videos are done in under 3 seconds.
